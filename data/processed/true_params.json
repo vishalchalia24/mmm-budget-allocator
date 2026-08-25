@@ -1,0 +1,50 @@
+{
+  "channels": {
+    "tv": {
+      "alpha": 0.75,
+      "k": 28000,
+      "s": 1.6,
+      "beta": 62000
+    },
+    "ooh": {
+      "alpha": 0.6,
+      "k": 12000,
+      "s": 1.4,
+      "beta": 18000
+    },
+    "print": {
+      "alpha": 0.45,
+      "k": 8000,
+      "s": 1.2,
+      "beta": 9000
+    },
+    "social": {
+      "alpha": 0.3,
+      "k": 15000,
+      "s": 1.8,
+      "beta": 34000
+    },
+    "search": {
+      "alpha": 0.1,
+      "k": 10000,
+      "s": 2.0,
+      "beta": 41000
+    }
+  },
+  "controls": {
+    "intercept": 180000,
+    "trend": 220,
+    "price": -900,
+    "promo": 26000,
+    "holiday": 14000,
+    "season_amp": 30000
+  },
+  "l_max": 8,
+  "true_roas": {
+    "tv": 3.02,
+    "ooh": 1.45,
+    "print": 1.01,
+    "social": 1.44,
+    "search": 2.07
+  }
+}

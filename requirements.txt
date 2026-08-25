@@ -1,0 +1,6 @@
+﻿pymc-marketing==1.0.0
+nutpie
+numba
+ipykernel
+streamlit
+holidays
