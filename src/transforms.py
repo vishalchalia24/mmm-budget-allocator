@@ -1,4 +1,8 @@
-"""Media transformations shared across notebooks and the Streamlit app."""
+"""Adstock and saturation, shared by the notebooks.
+
+Hill saturation here matches the data generator in notebook 02. The fitted model uses
+logistic saturation instead - see notebook 03 for why.
+"""
 import numpy as np
 
 

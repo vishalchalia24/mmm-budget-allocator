@@ -1,6 +1,9 @@
-﻿pymc-marketing==1.0.0
+pymc-marketing==1.0.0
 nutpie
 numba
-ipykernel
-streamlit
+scikit-learn
+scipy
+cloudpickle
 holidays
+matplotlib
+ipykernel

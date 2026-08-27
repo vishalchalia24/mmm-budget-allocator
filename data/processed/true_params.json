@@ -41,10 +41,10 @@
   },
   "l_max": 8,
   "true_roas": {
-    "tv": 3.02,
-    "ooh": 1.45,
-    "print": 1.01,
-    "social": 1.44,
-    "search": 2.07
+    "tv": 3.06,
+    "ooh": 1.47,
+    "print": 1.02,
+    "social": 1.45,
+    "search": 2.06
   }
 }
